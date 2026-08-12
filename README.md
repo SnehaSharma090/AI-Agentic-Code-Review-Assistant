@@ -82,8 +82,13 @@ streamlit run app.py
 
 The goal is to explore how software engineering practices, static analysis, automation, and AI-assisted workflows can work together to improve the code review process.
 
-## Author
+## 👩‍💻 Author
 
-**Sneha Sharma**
+**Sneha Sharma**  
+GitHub: [@SnehaSharma090](https://github.com/SnehaSharma090)
 
-GitHub: [SnehaSharma090](https://github.com/SnehaSharma090)
+## 💙 Enjoyed the project?
+
+If you found this project useful or interesting, feel free to ⭐ **star the repository** and **follow me on GitHub**. Your support genuinely motivates me to keep building, learning, and sharing more projects! 🚀
+
+**Thanks for stopping by!** 🙌
