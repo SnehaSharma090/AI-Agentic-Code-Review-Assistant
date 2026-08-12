@@ -1,0 +1,17 @@
+PEP8:
+Avoid long lines and follow proper indentation.
+
+PEP8:
+Use snake_case for variable names in Python.
+
+OWASP:
+Do not hardcode passwords in source code.
+
+OWASP:
+Avoid eval() because it can execute arbitrary code.
+
+OWASP:
+Always validate user input before processing.
+
+Best Practice:
+Avoid infinite loops without exit conditions.
